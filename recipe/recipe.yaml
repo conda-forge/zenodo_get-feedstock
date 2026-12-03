@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "3.1.0"
+  version: "3.2.0"
 
 package:
   name: zenodo_get
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/z/zenodo_get/zenodo_get-${{ version }}.tar.gz
-  sha256: 73c945198853aa362cf8ce6a71b9f1112671ce995622a1969978ffdf12ecd10f
+  sha256: 0e8ef9e6f60b5400a34722c2af9a8dbb956d3bd9081d6f12275046f1e70a09b0
 
 build:
   number: 0
